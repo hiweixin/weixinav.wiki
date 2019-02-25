@@ -4,6 +4,6 @@
 ### 最新地址2：https://bg0074.trade
 ###  最新地址3：https://bg0075.trade
 ### 最新地址3：https://bg0076.trade
-### 永久地址：weixinav.com
+### 永久地址：[weixinav.com](http://weixinav.com)
 ### 邮箱找回：
 ### 如果以上地址均不可用，请发邮件到 weixinav＃gmail.com（请将＃改成@）索取最新地址。
